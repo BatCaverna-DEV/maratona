@@ -1,0 +1,75 @@
+# ================================
+# Ignore geral do projeto
+# ================================
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# BACK-END (maratona-back)
+# ================================
+
+maratona-back/node_modules/
+maratona-back/dist/
+maratona-back/build/
+maratona-back/tmp/
+maratona-back/.cache/
+maratona-back/.env
+maratona-back/*.env
+maratona-back/.npm/
+maratona-back/coverage/
+maratona-back/.eslintcache
+maratona-back/*.tsbuildinfo
+maratona-back/pids/
+maratona-back/*.pid
+maratona-back/*.pid.lock
+
+# PM2 logs (caso use)
+maratona-back/pids/
+maratona-back/*.pid
+maratona-back/*.seed
+
+
+# ================================
+# FRONT-END (maratona-front)
+# ================================
+
+maratona-front/node_modules/
+maratona-front/dist/
+maratona-front/build/
+maratona-front/.cache/
+maratona-front/.env
+maratona-front/*.env
+maratona-front/.eslintcache
+maratona-front/.npm/
+maratona-front/coverage/
+
+# Ferramentas / frameworks
+maratona-front/.next/
+maratona-front/.nuxt/
+maratona-front/.svelte-kit/
+maratona-front/.parcel-cache/
+
+# ================================
+# Editores / IDEs
+# ================================
+
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
